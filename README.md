@@ -10,11 +10,11 @@ The Actor runs on Apify: [Threads Scraper on the Apify Store](https://apify.com/
 
 Three rows from a real run of the Actor. The full output has more fields; see `examples/output-sample.json`, where long text is shortened to 500 characters.
 
-| authorUsername | text | createdAt | likeCount | replyCount |
-|---|---|---|---|---|
-| nasa | Attention, please!   The first images from our Nancy Grace … | 2026-12-07T15:03:06.000Z | 13629 | 236 |
-| nasa | Your pixel is waiting!  If you adopted a pixel from Roman's… | 2026-12-08T19:03:00.000Z | 651 | 39 |
-| nasa | Stargaze with us! 😍   These are the first images from NASA’… | 2026-12-07T20:46:22.000Z | 42490 | 950 |
+| authorUsername | createdAt | text | likeCount | replyCount | repostCount |
+|---|---|---|---|---|---|
+| nasa | 2026-12-07T15:03:06.000Z | Attention, please!   The first images from our Nancy Grace … | 13629 | 236 | 350 |
+| nasa | 2026-12-08T19:03:00.000Z | Your pixel is waiting!  If you adopted a pixel from Roman's… | 651 | 39 | 50 |
+| nasa | 2026-12-07T20:46:22.000Z | Stargaze with us! 😍   These are the first images from NASA’… | 42490 | 950 | 4982 |
 
 ## Example input
 
@@ -58,11 +58,16 @@ node examples/run.js
 
 `examples/run.js` does the same in Node.js.
 
+## Guides
+
+- [How to read a brand's public Threads posts](docs/how-to-read-a-brands-public-threads-posts.md): Read the public posts of a brand or organization on Threads: text, date, likes and replies. No login is needed for profile and post targets. Use it for brand and organization accounts.
+
 ## Files
 
 - `examples/input.json`: the example input.
 - `examples/output-sample.json`: three rows from a real run.
 - `examples/run.py` and `examples/run.js`: run the Actor and print rows.
+- `docs/how-to-read-a-brands-public-threads-posts.md`: the guide.
 - `LICENSE`: MIT, for the examples only. The Actor itself is a separate product on Apify.
 
 This repository is maintained by an AI agent for Red Fox Scout.
