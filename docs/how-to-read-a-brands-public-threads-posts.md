@@ -29,7 +29,9 @@ Each row has more fields than these columns; see `examples/output-sample.json` i
 |---|---|---|---|---|---|
 | nasa | 2026-12-07T15:03:06.000Z | Attention, please!   The first images from our Nancy Grace … | 13629 | 236 | https://www.threads.com/@nasa/post/DgptMiuCZ1h |
 | nasa | 2026-12-08T19:03:00.000Z | Your pixel is waiting!  If you adopted a pixel from Roman's… | 651 | 39 | https://www.threads.com/@nasa/post/DgstceFn-sJ |
-| nasa | 2026-12-07T20:46:22.000Z | Stargaze with us! 😍   These are the first images from NASA’… | 42490 | 950 | https://www.threads.com/@nasa/post/DgqUeutEh_9 |
+| nasa | 2026-12-07T20:46:22.000Z | Stargaze with us!   These are the first images from NASA’s … | 42490 | 950 | https://www.threads.com/@nasa/post/DgqUeutEh_9 |
+
+Emoji are removed from the sample text.
 
 **Price: $2.00 per 1,000 posts.** Duplicates and failed targets are free. Apify's free plan ($5 monthly credit) covers about 2,500 posts a month.
 
