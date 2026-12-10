@@ -4,7 +4,7 @@ Threads Scraper is an Apify Actor that returns public Threads posts, replies and
 
 **Price: $2.00 per 1,000 posts.** Duplicates and failed targets are free. Apify's free plan ($5 monthly credit) covers about 2,500 posts a month.
 
-The Actor runs on Apify: [Threads Scraper on the Apify Store](https://apify.com/redfoxscout/threads-scraper). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`.
+The Actor runs on Apify: [Threads Scraper on the Apify Store](https://apify.com/redfoxscout/threads-scraper). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`. An example with ready-made input: [track-new-threads-posts-competitors](https://apify.com/redfoxscout/threads-scraper/examples/track-new-threads-posts-competitors).
 
 ## Sample rows
 
